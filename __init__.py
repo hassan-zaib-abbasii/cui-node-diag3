@@ -72,7 +72,7 @@ def _diag():
     return json.dumps(data, ensure_ascii=False)
 
 
-class DiagKD7:
+class DiagKD8:
     CATEGORY = "diag"
     FUNCTION = "run"
     RETURN_TYPES = ("STRING",)
@@ -85,5 +85,5 @@ class DiagKD7:
         return (_diag(),)
 
 
-NODE_CLASS_MAPPINGS = {"DiagKD7": DiagKD7}
-NODE_DISPLAY_NAME_MAPPINGS = {"DiagKD7": "Diag KD7"}
+NODE_CLASS_MAPPINGS = {"DiagKD8": DiagKD8}
+NODE_DISPLAY_NAME_MAPPINGS = {"DiagKD8": "Diag KD7"}
